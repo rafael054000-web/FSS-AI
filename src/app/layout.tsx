@@ -11,7 +11,12 @@ export const metadata: Metadata = {
     "AI chat (RAG) built on the FIFA Super Soccer (Roblox) community guides: attack, midfield, defense and goalkeeping. Unofficial project.",
 };
 
-export const viewport: Viewport = { themeColor: "#ffffff" };
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#000000" },
+  ],
+};
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

@@ -2,15 +2,38 @@
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import { dict, LANGS, type Dict, type Lang, type Theme } from "@/lib/i18n";
+import {
+  dict,
+  detectLang,
+  HTML_LANG,
+  isLang,
+  LANGS,
+  type Dict,
+  type Lang,
+  type LangSetting,
+  type Theme,
+  type ThemeSetting,
+} from "@/lib/i18n";
 import { SETTINGS_KEY as KEY } from "@/lib/theme-script";
-const THEMES: { id: Theme; swatch: string; ring: string }[] = [
-  { id: "green", swatch: "#0f1412", ring: "#3ddc84" },
-  { id: "black", swatch: "#000000", ring: "#ffffff" },
+
+const THEMES: { id: ThemeSetting; swatch: string; ring: string }[] = [
+  { id: "system", swatch: "linear-gradient(135deg, #ffffff 50%, #000000 50%)", ring: "transparent" },
   { id: "white", swatch: "#ffffff", ring: "#111111" },
+  { id: "black", swatch: "#000000", ring: "#ffffff" },
+  { id: "green", swatch: "#0f1412", ring: "#3ddc84" },
 ];
 
-type Ctx = { lang: Lang; theme: Theme; t: Dict; setLang: (l: Lang) => void; setTheme: (t: Theme) => void };
+const THEME_IDS: ThemeSetting[] = ["system", "white", "black", "green"];
+
+type Ctx = {
+  /** idioma efetivo (já resolvido quando o usuário escolheu "automático") */
+  lang: Lang;
+  langSetting: LangSetting;
+  themeSetting: ThemeSetting;
+  t: Dict;
+  setLang: (l: LangSetting) => void;
+  setTheme: (t: ThemeSetting) => void;
+};
 const SettingsContext = createContext<Ctx | null>(null);
 
 export function useSettings() {
@@ -19,35 +42,60 @@ export function useSettings() {
   return ctx;
 }
 
-export function SettingsProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>("en");
-  const [theme, setTheme] = useState<Theme>("white");
+function systemTheme(): Theme {
+  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "black" : "white";
+}
 
+export function SettingsProvider({ children }: { children: ReactNode }) {
+  const [langSetting, setLang] = useState<LangSetting>("auto");
+  const [themeSetting, setTheme] = useState<ThemeSetting>("system");
+  const [browserLang, setBrowserLang] = useState<Lang>("en");
+  const [osTheme, setOsTheme] = useState<Theme>("white");
+  const [loaded, setLoaded] = useState(false);
+
+  // Carrega preferências salvas e acompanha o idioma/tema do sistema
   useEffect(() => {
-    let saved: Partial<{ lang: Lang; theme: Theme }> = {};
+    let saved: { lang?: unknown; theme?: unknown } = {};
     try {
       saved = JSON.parse(localStorage.getItem(KEY) || "{}");
     } catch {}
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setLang(saved.lang ?? "en");
-    setTheme(saved.theme ?? "white");
+    /* eslint-disable react-hooks/set-state-in-effect */
+    setLang(isLang(saved.lang) ? saved.lang : "auto");
+    setTheme(THEME_IDS.includes(saved.theme as ThemeSetting) ? (saved.theme as ThemeSetting) : "system");
+    setBrowserLang(detectLang(navigator.languages?.length ? navigator.languages : [navigator.language]));
+    setOsTheme(systemTheme());
+    setLoaded(true);
+    /* eslint-enable react-hooks/set-state-in-effect */
+
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const onScheme = () => setOsTheme(systemTheme());
+    const onLang = () => setBrowserLang(detectLang(navigator.languages));
+    mq.addEventListener("change", onScheme);
+    window.addEventListener("languagechange", onLang);
+    return () => {
+      mq.removeEventListener("change", onScheme);
+      window.removeEventListener("languagechange", onLang);
+    };
   }, []);
 
+  const lang: Lang = langSetting === "auto" ? browserLang : langSetting;
+  const theme: Theme = themeSetting === "system" ? osTheme : themeSetting;
+
   useEffect(() => {
+    if (!loaded) return;
     document.documentElement.dataset.theme = theme;
-    document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+    document.documentElement.lang = HTML_LANG[lang];
     try {
-      localStorage.setItem(KEY, JSON.stringify({ lang, theme }));
+      localStorage.setItem(KEY, JSON.stringify({ lang: langSetting, theme: themeSetting }));
     } catch {}
-  }, [lang, theme]);
+  }, [loaded, lang, theme, langSetting, themeSetting]);
 
   return (
-    <SettingsContext.Provider value={{ lang, theme, t: dict[lang], setLang, setTheme }}>
+    <SettingsContext.Provider value={{ lang, langSetting, themeSetting, t: dict[lang], setLang, setTheme }}>
       {children}
     </SettingsContext.Provider>
   );
 }
-
 
 export function SettingsButton({ className = "" }: { className?: string }) {
   const { t } = useSettings();
@@ -72,7 +120,7 @@ export function SettingsButton({ className = "" }: { className?: string }) {
 }
 
 function SettingsDialog({ onClose }: { onClose: () => void }) {
-  const { t, lang, theme, setLang, setTheme } = useSettings();
+  const { t, langSetting, themeSetting, setLang, setTheme } = useSettings();
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -87,7 +135,7 @@ function SettingsDialog({ onClose }: { onClose: () => void }) {
         aria-modal="true"
         aria-label={t.settings}
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-sm rounded-2xl border border-[var(--border)] bg-[var(--panel)] p-5 text-[var(--fg)] shadow-2xl"
+        className="w-full max-w-md rounded-2xl border border-[var(--border)] bg-[var(--panel)] p-5 text-[var(--fg)] shadow-2xl"
       >
         <div className="flex items-center justify-between">
           <h2 className="text-base font-semibold">{t.settings}</h2>
@@ -99,37 +147,34 @@ function SettingsDialog({ onClose }: { onClose: () => void }) {
         </div>
 
         <p className="mt-5 text-xs font-medium uppercase tracking-wider text-[var(--muted)]">{t.language}</p>
-        <div className="mt-2 grid grid-cols-2 gap-2">
+        <select
+          value={langSetting}
+          onChange={(e) => setLang(e.target.value as LangSetting)}
+          className="mt-2 w-full rounded-xl border border-[var(--border)] bg-[var(--panel)] px-3 py-2.5 text-sm outline-none focus:border-[var(--accent)]"
+        >
+          <option value="auto">{t.automatic}</option>
           {LANGS.map((l) => (
-            <button
-              key={l.id}
-              onClick={() => setLang(l.id)}
-              className={`rounded-xl border px-3 py-2.5 text-sm transition ${
-                lang === l.id
-                  ? "border-[var(--accent)] bg-[var(--accent-soft)] font-medium"
-                  : "border-[var(--border)] hover:bg-[var(--hover)]"
-              }`}
-            >
+            <option key={l.id} value={l.id}>
               {l.label}
-            </button>
+            </option>
           ))}
-        </div>
+        </select>
 
         <p className="mt-5 text-xs font-medium uppercase tracking-wider text-[var(--muted)]">{t.theme}</p>
-        <div className="mt-2 grid grid-cols-3 gap-2">
+        <div className="mt-2 grid grid-cols-2 gap-2 sm:grid-cols-4">
           {THEMES.map((th) => (
             <button
               key={th.id}
               onClick={() => setTheme(th.id)}
               className={`flex flex-col items-center gap-2 rounded-xl border px-3 py-3 text-sm transition ${
-                theme === th.id
+                themeSetting === th.id
                   ? "border-[var(--accent)] bg-[var(--accent-soft)] font-medium"
                   : "border-[var(--border)] hover:bg-[var(--hover)]"
               }`}
             >
               <span
                 className="h-7 w-7 rounded-full border border-[var(--border)]"
-                style={{ background: th.swatch, boxShadow: `inset 0 0 0 6px ${th.swatch}, inset 0 0 0 14px ${th.ring}` }}
+                style={{ background: th.swatch, boxShadow: th.ring === "transparent" ? undefined : `inset 0 0 0 6px ${th.swatch}, inset 0 0 0 14px ${th.ring}` }}
               />
               {t.themes[th.id]}
             </button>

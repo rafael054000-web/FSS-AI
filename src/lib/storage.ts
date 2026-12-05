@@ -12,7 +12,18 @@ const KEY = "fss-ai:conversations:v1";
 export function loadConversations(): Conversation[] {
   try {
     const raw = localStorage.getItem(KEY);
-    const list = raw ? (JSON.parse(raw) as Conversation[]) : [];
+    const parsed: unknown = raw ? JSON.parse(raw) : [];
+    if (!Array.isArray(parsed)) return [];
+    // Descarta entradas corrompidas ou editadas à mão para não quebrar a página
+    const list = parsed.filter(
+      (c): c is Conversation =>
+        !!c &&
+        typeof c.id === "string" &&
+        typeof c.title === "string" &&
+        typeof c.updatedAt === "number" &&
+        Array.isArray(c.messages) &&
+        c.messages.every((m: unknown) => !!m && typeof m === "object" && Array.isArray((m as { parts?: unknown }).parts)),
+    );
     return list.sort((a, b) => b.updatedAt - a.updatedAt);
   } catch {
     return [];

@@ -47,7 +47,20 @@ export function Message({ message, streaming }: { message: FssUIMessage; streami
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
               components={{
-                a: ({ ...props }) => <a {...props} target="_blank" rel="noreferrer" />,
+                a: ({ href, children }) => (
+                  <a href={href} target="_blank" rel="noopener noreferrer nofollow">
+                    {children}
+                  </a>
+                ),
+                // Só mostra imagens do próprio site (/media/...): bloqueia rastreadores e
+                // imagens externas que alguém tente fazer a IA colocar na resposta
+                img: ({ src, alt }) =>
+                  typeof src === "string" && /^\/media\/[\w.-]+$/.test(src) ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={src} alt={alt ?? ""} loading="lazy" />
+                  ) : (
+                    <span className="text-[var(--muted)]">[{alt || "image"}]</span>
+                  ),
               }}
             >
               {text}
