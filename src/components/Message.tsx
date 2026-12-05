@@ -5,14 +5,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import type { FssUIMessage, Source } from "@/lib/types";
 import { Logo } from "./Logo";
-
-const POSITION_LABEL: Record<string, string> = {
-  atk: "Ataque",
-  cm: "Meio-campo",
-  def: "Defesa",
-  gk: "Goleiro",
-  geral: "Geral",
-};
+import { useSettings } from "./Settings";
 
 function textOf(m: FssUIMessage) {
   return m.parts
@@ -27,6 +20,7 @@ function sourcesOf(m: FssUIMessage): Source[] {
 }
 
 export function Message({ message, streaming }: { message: FssUIMessage; streaming: boolean }) {
+  const { t } = useSettings();
   const text = textOf(message);
   const [showSources, setShowSources] = useState(false);
 
@@ -72,7 +66,7 @@ export function Message({ message, streaming }: { message: FssUIMessage; streami
                   onClick={() => setShowSources((o) => !o)}
                   className="rounded-lg px-2 py-1 text-xs text-[var(--muted)] transition hover:bg-[var(--hover)] hover:text-[var(--fg)]"
                 >
-                  {showSources ? "Ocultar fontes" : `Fontes (${sources.length})`}
+                  {showSources ? t.hideSources : t.sources(sources.length)}
                 </button>
               )}
             </div>
@@ -85,8 +79,9 @@ export function Message({ message, streaming }: { message: FssUIMessage; streami
 }
 
 function Thinking() {
+  const { t } = useSettings();
   return (
-    <div className="flex h-7 items-center gap-1.5" aria-label="Pensando">
+    <div className="flex h-7 items-center gap-1.5" aria-label={t.thinking}>
       {[0, 1, 2].map((i) => (
         <span
           key={i}
@@ -99,6 +94,7 @@ function Thinking() {
 }
 
 function CopyButton({ text }: { text: string }) {
+  const { t } = useSettings();
   const [done, setDone] = useState(false);
   return (
     <button
@@ -109,12 +105,13 @@ function CopyButton({ text }: { text: string }) {
       }}
       className="rounded-lg px-2 py-1 text-xs text-[var(--muted)] transition hover:bg-[var(--hover)] hover:text-[var(--fg)]"
     >
-      {done ? "Copiado ✓" : "Copiar"}
+      {done ? t.copied : t.copy}
     </button>
   );
 }
 
 function Sources({ items }: { items: Source[] }) {
+  const { t } = useSettings();
   return (
     <div>
       {(
@@ -124,13 +121,13 @@ function Sources({ items }: { items: Source[] }) {
               <div className="flex items-center gap-2">
                 <span className="text-[var(--muted)]">[{i + 1}]</span>
                 <span className="rounded-full bg-[var(--accent-soft)] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[var(--accent)]">
-                  {POSITION_LABEL[s.position] ?? s.position}
+                  {t.positions[s.position] ?? s.position}
                 </span>
               </div>
               <p className="mt-1.5 font-medium text-[var(--fg)]">{s.title}</p>
               <p className="text-[var(--muted)]">
                 {s.section}
-                {s.author ? ` · por ${s.author}` : ""}
+                {s.author ? ` · ${t.by} ${s.author}` : ""}
               </p>
               {s.videos.length > 0 && (
                 <div className="mt-1.5 flex flex-wrap gap-x-3 gap-y-1">

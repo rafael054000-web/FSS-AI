@@ -1,5 +1,5 @@
 // FSS AI — gera o índice vetorial (src/data/index.json) a partir de content/**/*.md
-// Uso: npm run index      (precisa de GOOGLE_GENERATIVE_AI_API_KEY no .env.local)
+// Uso: npm run index      (precisa de GOOGLE_GENERATIVE_AI_API_KEY no .env ou .env.local)
 //
 // Cada arquivo .md é dividido nas seções "## ". Cada seção vira um trecho com
 // embedding. Links do YouTube dentro da seção viram "vídeos" daquele trecho.
@@ -13,13 +13,14 @@ import { google } from "@ai-sdk/google";
 const ROOT = process.cwd();
 const CONTENT_DIR = path.join(ROOT, "content");
 const OUT_FILE = path.join(ROOT, "src", "data", "index.json");
-const MODEL = "gemini-embedding-001";
+// Tenta os modelos em ordem: o Google às vezes tira modelos antigos de contas novas
+const MODELS = [process.env.EMBEDDING_MODEL, "gemini-embedding-001", "gemini-embedding-2"].filter(Boolean);
 const DIMENSIONS = 768;
 const MAX_CHARS = 1800;
 const BATCH = 50;
 
 if (!process.env.GOOGLE_GENERATIVE_AI_API_KEY) {
-  console.error("Falta GOOGLE_GENERATIVE_AI_API_KEY no .env.local");
+  console.error("Falta GOOGLE_GENERATIVE_AI_API_KEY no .env ou .env.local");
   process.exit(1);
 }
 
@@ -93,15 +94,36 @@ const chunks = [];
 for (const f of files) chunks.push(...chunkFile(f, await readFile(f, "utf8")));
 console.log(`${files.length} arquivos → ${chunks.length} trechos`);
 
-const model = google.embeddingModel(MODEL);
-for (let i = 0; i < chunks.length; i += BATCH) {
-  const batch = chunks.slice(i, i + BATCH);
+async function embedBatch(modelId, batch) {
   const { embeddings } = await embedMany({
-    model,
+    model: google.embeddingModel(modelId),
     // título + seção ajudam a busca a entender o contexto do trecho
     values: batch.map((c) => `${c.title} — ${c.section}\n\n${c.text}`),
     providerOptions: { google: { taskType: "RETRIEVAL_DOCUMENT", outputDimensionality: DIMENSIONS } },
+    maxRetries: 1,
   });
+  return embeddings;
+}
+
+let MODEL = null;
+for (let i = 0; i < chunks.length; i += BATCH) {
+  const batch = chunks.slice(i, i + BATCH);
+  let embeddings;
+  if (MODEL) {
+    embeddings = await embedBatch(MODEL, batch);
+  } else {
+    for (const candidate of MODELS) {
+      try {
+        embeddings = await embedBatch(candidate, batch);
+        MODEL = candidate;
+        console.log(`Usando o modelo de embedding: ${MODEL}`);
+        break;
+      } catch (err) {
+        console.warn(`  ${candidate} falhou: ${err.message}`);
+      }
+    }
+    if (!MODEL) throw new Error("Nenhum modelo de embedding funcionou. Confira a chave da API.");
+  }
   batch.forEach((c, j) => {
     c.embedding = embeddings[j].map((v) => Math.round(v * 1e5) / 1e5);
   });

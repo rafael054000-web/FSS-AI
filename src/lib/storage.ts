@@ -35,5 +35,5 @@ export function newId() {
 
 export function titleFrom(text: string) {
   const t = text.replace(/\s+/g, " ").trim();
-  return t.length > 42 ? `${t.slice(0, 42)}…` : t || "Nova conversa";
+  return t.length > 42 ? `${t.slice(0, 42)}…` : t || "New chat";
 }

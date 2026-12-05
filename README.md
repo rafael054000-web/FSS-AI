@@ -1,46 +1,48 @@
 # FSS AI
 
-Assistente com IA (RAG) treinado nos manuais da comunidade do **FIFA Super Soccer** (Roblox): ataque, meio-campo, defesa e goleiro. Interface no estilo ChatGPT, custo zero, hospedado na Vercel.
+An AI assistant (RAG) built on the **FIFA Super Soccer** (Roblox) community guides: attack, midfield, defense and goalkeeping. ChatGPT-style interface in English and Portuguese, three themes, zero cost, hosted on Vercel.
 
-> Projeto da comunidade, sem afiliação com a FIFA ou com os desenvolvedores do jogo.
+> Community project, not affiliated with FIFA or the game's developers.
 
-## Como funciona
+## How it works
 
 ```
-Discord ──export──▶ raw/*.json ──curadoria──▶ content/*.md ──embeddings──▶ src/data/index.json
+Discord ──export──▶ raw/*.json ──curation──▶ content/*.md ──embeddings──▶ src/data/index.json
                                                                                   │
-Pergunta ─▶ /api/chat ─▶ embedding da pergunta ─▶ top-k por similaridade ─────────┘
+Question ─▶ /api/chat ─▶ embed the question ─▶ top-k by cosine similarity ────────┘
                               │
-                              └─▶ Gemini responde só com os trechos encontrados (+ fontes e vídeos)
+                              └─▶ Gemini answers using only the retrieved excerpts (+ sources and videos)
 ```
 
-- **Sem banco de dados:** a base é pequena, então os vetores ficam num JSON versionado e a busca é feita em memória (similaridade de cosseno).
-- **Histórico** salvo no `localStorage` do navegador, sem login.
-- **Limite por IP** para proteger a cota gratuita da API.
+- **No database:** the knowledge base is small, so the vectors live in a versioned JSON file and search runs in memory (cosine similarity).
+- **Chat history** is stored in the browser's `localStorage`, with no login.
+- **Per-IP rate limit** protects the free API quota.
+- **i18n + themes:** English / Português and Green / Black / White, chosen from the gear icon and saved in the browser.
+- The knowledge base is written in Portuguese; the model replies in the user's language.
 
 ## Stack
 
-Next.js (App Router) · TypeScript · Tailwind CSS · Vercel AI SDK · Google Gemini (chat + `gemini-embedding-001`)
+Next.js (App Router) · TypeScript · Tailwind CSS · Vercel AI SDK · Google Gemini (chat + embeddings)
 
-## Rodando localmente
+## Running locally
 
 ```bash
 npm install
-cp .env.example .env.local       # coloque sua GOOGLE_GENERATIVE_AI_API_KEY
-npm run index                    # gera src/data/index.json a partir de content/
+cp .env.example .env.local       # add your GOOGLE_GENERATIVE_AI_API_KEY
+npm run index                    # builds src/data/index.json from content/
 npm run dev
 ```
 
-Chave grátis do Gemini: https://aistudio.google.com/apikey
+Free Gemini key: https://aistudio.google.com/apikey
 
-## Atualizando a base
+## Updating the knowledge base
 
-1. `npm run export:discord`: exporta os canais para `raw/` (precisa de `DISCORD_TOKEN` no `.env`)
-2. Edite ou crie arquivos em `content/<posição>/*.md` (frontmatter: `title`, `position`, `author`)
-3. `npm run index` e faça commit do `src/data/index.json`
+1. `npm run export:discord` exports the channels to `raw/` (needs `DISCORD_TOKEN` in `.env`)
+2. Edit or add files in `content/<position>/*.md` (frontmatter: `title`, `position`, `author`)
+3. Run `npm run index` and commit `src/data/index.json`
 
-Cada seção `## ` de um arquivo vira um trecho pesquisável. Links do YouTube dentro da seção aparecem como vídeos nas fontes.
+Each `## ` section becomes a searchable excerpt. YouTube links inside a section show up as videos in the sources.
 
 ## Deploy
 
-Importe o repositório na Vercel e adicione `GOOGLE_GENERATIVE_AI_API_KEY` nas variáveis de ambiente. Cada push na `main` gera um deploy novo.
+Import the repository on Vercel and add `GOOGLE_GENERATIVE_AI_API_KEY` as an environment variable. Every push to `main` triggers a new deploy.

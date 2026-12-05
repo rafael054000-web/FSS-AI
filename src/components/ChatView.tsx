@@ -6,13 +6,7 @@ import type { FssUIMessage } from "@/lib/types";
 import { Message } from "./Message";
 import { Composer } from "./Composer";
 import { Logo } from "./Logo";
-
-const SUGGESTIONS = [
-  { title: "Como não tomar perf", sub: "no ataque, on reg" },
-  { title: "Posicionamento de goleiro", sub: "e timing de dive" },
-  { title: "O que é TP Air", sub: "e como fazer" },
-  { title: "Quantas linhas no goaltend", sub: "de acordo com meu ping" },
-];
+import { useSettings } from "./Settings";
 
 export function ChatView({
   id,
@@ -28,6 +22,7 @@ export function ChatView({
     messages: initialMessages,
   });
 
+  const { t, lang } = useSettings();
   const busy = status === "submitted" || status === "streaming";
   const bottomRef = useRef<HTMLDivElement>(null);
 
@@ -42,7 +37,7 @@ export function ChatView({
 
   const send = (text: string) => {
     clearError();
-    sendMessage({ text });
+    sendMessage({ text }, { body: { lang } });
   };
 
   if (messages.length === 0) {
@@ -50,15 +45,15 @@ export function ChatView({
       <div className="flex flex-1 flex-col items-center justify-center px-4 pb-10">
         <Logo size={52} />
         <h1 className="mt-5 text-center text-2xl font-semibold tracking-tight sm:text-3xl">
-          O que você quer aprender no FSS?
+          {t.heroTitle}
         </h1>
         <p className="mt-2 text-center text-sm text-[var(--muted)]">
-          Manuais da comunidade de ataque, meio-campo, defesa e goleiro, num chat.
+          {t.heroSubtitle}
         </p>
         <div className="mt-8 w-full max-w-2xl">
           <Composer onSend={send} onStop={stop} busy={busy} autoFocus />
           <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-2">
-            {SUGGESTIONS.map((s) => (
+            {t.suggestions.map((s) => (
               <button
                 key={s.title}
                 onClick={() => send(`${s.title} ${s.sub}?`)}
@@ -86,9 +81,9 @@ export function ChatView({
           )}
           {error && (
             <div className="rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300">
-              {error.message || "Algo deu errado."}{" "}
-              <button onClick={() => regenerate()} className="ml-1 underline">
-                Tentar de novo
+              {error.message || t.genericError}{" "}
+              <button onClick={() => regenerate({ body: { lang } })} className="ml-1 underline">
+                {t.retry}
               </button>
             </div>
           )}
@@ -98,7 +93,7 @@ export function ChatView({
       <div className="mx-auto w-full max-w-3xl px-4 pb-4">
         <Composer onSend={send} onStop={stop} busy={busy} autoFocus />
         <p className="mt-2 text-center text-[11px] text-[var(--muted)]">
-          A FSS AI pode errar. Dicas podem mudar com updates do jogo.
+          {t.footer}
         </p>
       </div>
     </div>

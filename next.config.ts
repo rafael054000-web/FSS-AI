@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Esconde o botão "N" do Next.js (só aparece no npm run dev, nunca no site publicado)
+  devIndicators: false,
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

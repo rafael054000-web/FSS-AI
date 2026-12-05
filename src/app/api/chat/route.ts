@@ -6,30 +6,57 @@ import {
   toUIMessageStream,
 } from "ai";
 import { google } from "@ai-sdk/google";
-import { retrieve, formatContext } from "@/lib/rag";
+import { retrieve, formatContext, isIndexEmpty } from "@/lib/rag";
 import { checkRateLimit } from "@/lib/rate-limit";
 import type { FssUIMessage, Source } from "@/lib/types";
 
 export const maxDuration = 30;
 
-const MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+// Modelos do plano grátis mudam com o tempo: troque com GEMINI_MODEL se este sair do ar.
+const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 const MAX_HISTORY = 10;
 const MAX_INPUT_CHARS = 1500;
+const DEV = process.env.NODE_ENV !== "production";
 
-const SYSTEM = `Você é a FSS AI, uma assistente da comunidade especializada no jogo FIFA Super Soccer (FSS / SLS) do Roblox.
-Você NÃO é oficial e não tem afiliação com a FIFA nem com os desenvolvedores do jogo.
+type Lang = "en" | "pt";
 
-Como responder:
-- Responda no idioma do usuário (padrão: português do Brasil), num tom direto e amigável de quem joga e conhece a comunidade.
-- Use SOMENTE as informações dos trechos da base de conhecimento abaixo. Não invente mecânicas, números, atalhos ou nomes.
-- Se a base não cobrir a pergunta, diga isso com honestidade e sugira algo próximo que a base cobre. Nada de chute.
-- Mantenha os termos da comunidade (wall, perf, on reg / off reg, TP air, TP GT, goaltend, screen delay, ping, HB etc.) e explique-os quando ajudar.
-- Quando um trecho tiver vídeos e o usuário pedir exemplo, clipe ou vídeo, inclua os links em markdown.
-- Se um trecho tiver uma imagem (![...](/media/...)) que ajude a explicar, inclua-a na resposta com o mesmo markdown.
-- Se citar quem criou uma dica, use o autor indicado no trecho.
-- Use markdown: listas curtas e **negrito** nos pontos-chave. Seja objetivo.
-- Algumas dicas dependem da versão/update do jogo; se o trecho indicar isso, avise.
-- Recuse educadamente assuntos que não tenham relação com o FSS.`;
+const ERRORS: Record<Lang, Record<string, string>> = {
+  en: {
+    minute: "Too many questions in a row. Wait a minute and try again.",
+    daily: "You've reached today's question limit. Come back tomorrow!",
+    noKey: "Server is missing GOOGLE_GENERATIVE_AI_API_KEY.",
+    empty: "Empty message.",
+    stream: "Something went wrong while generating the answer. Try again in a few seconds.",
+  },
+  pt: {
+    minute: "Muitas perguntas seguidas. Espera um minutinho e tenta de novo.",
+    daily: "Você atingiu o limite diário de perguntas. Volte amanhã!",
+    noKey: "Servidor sem GOOGLE_GENERATIVE_AI_API_KEY configurada.",
+    empty: "Mensagem vazia.",
+    stream: "Deu ruim ao gerar a resposta. Tenta de novo em alguns segundos.",
+  },
+};
+
+const LANG_NAME: Record<Lang, string> = { en: "English", pt: "Brazilian Portuguese" };
+
+function systemPrompt(lang: Lang) {
+  return `You are FSS AI, a community assistant specialized in the Roblox game FIFA Super Soccer (FSS / SLS).
+You are NOT official and have no affiliation with FIFA or the game's developers.
+Background: "SLS" stands for Super League Soccer, the game's name before it was acquired by FIFA and renamed FIFA Super Soccer. Treat SLS and FSS as the same game.
+
+How to answer:
+- Reply in ${LANG_NAME[lang]} by default. If the user clearly writes in another language, reply in that language.
+- The knowledge base below is written in Brazilian Portuguese; translate it naturally when replying in another language.
+- Use ONLY the information in the knowledge base excerpts below. Never invent mechanics, numbers, keybinds or names.
+- If the excerpts don't cover the question, say so honestly. Only suggest related topics that actually appear in the excerpts below; never claim the base covers something that isn't in them. No guessing.
+- Keep community slang untranslated (e.g. wall, perf, on reg / off reg, goaltend, ping) and explain it when helpful.
+- When an excerpt has videos and the user asks for an example, clip or video, include the links in markdown.
+- If an excerpt has an image (![...](/media/...)) that helps explain, include it in your answer with the same markdown.
+- When citing who created a tip, use the author given in the excerpt.
+- Use markdown: short lists and **bold** for key points. Be concise.
+- Some tips depend on the game version/update; warn about that when the excerpt says so.
+- Politely decline topics unrelated to FSS.`;
+}
 
 function textOf(m: FssUIMessage): string {
   return m.parts
@@ -38,31 +65,41 @@ function textOf(m: FssUIMessage): string {
     .join(" ");
 }
 
+function describeError(err: unknown, lang: Lang): string {
+  const msg = err instanceof Error ? err.message : String(err);
+  console.error("[chat] erro:", msg);
+  // Em desenvolvimento mostra o erro real para facilitar o debug
+  return DEV ? `${ERRORS[lang].stream}\n\n(${msg})` : ERRORS[lang].stream;
+}
+
 export async function POST(req: Request) {
+  const body: { messages: FssUIMessage[]; lang?: string } = await req.json();
+  const lang: Lang = body.lang === "pt" ? "pt" : "en";
+  const E = ERRORS[lang];
+
   const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
   const limit = checkRateLimit(ip);
-  if (!limit.ok) return new Response(limit.reason, { status: 429 });
+  if (!limit.ok) return new Response(E[limit.reason], { status: 429 });
 
-  if (!process.env.GOOGLE_GENERATIVE_AI_API_KEY) {
-    return new Response("Servidor sem GOOGLE_GENERATIVE_AI_API_KEY configurada.", { status: 500 });
-  }
+  if (!process.env.GOOGLE_GENERATIVE_AI_API_KEY) return new Response(E.noKey, { status: 500 });
 
-  const { messages }: { messages: FssUIMessage[] } = await req.json();
-  const history = messages.slice(-MAX_HISTORY);
+  const history = body.messages.slice(-MAX_HISTORY);
   const userMsgs = history.filter((m) => m.role === "user");
   const last = userMsgs.at(-1);
-  if (!last) return new Response("Mensagem vazia.", { status: 400 });
+  if (!last) return new Response(E.empty, { status: 400 });
 
   const question = textOf(last).slice(0, MAX_INPUT_CHARS);
   // Inclui a pergunta anterior na busca para entender follow-ups ("e no mobile?")
   const prev = userMsgs.at(-2);
   const searchQuery = prev ? `${textOf(prev).slice(0, 300)}\n${question}` : question;
 
+  if (isIndexEmpty()) console.warn("[chat] índice vazio: rode `npm run index` para a IA usar os manuais");
+
   let chunks: Awaited<ReturnType<typeof retrieve>> = [];
   try {
     chunks = await retrieve(searchQuery);
   } catch (err) {
-    console.error("Falha na busca:", err);
+    console.error("[chat] falha na busca:", err instanceof Error ? err.message : err);
   }
 
   const sources: Source[] = chunks.map((c) => ({
@@ -83,17 +120,16 @@ export async function POST(req: Request) {
 
       const result = streamText({
         model: google(MODEL),
-        system: `${SYSTEM}\n\n# Base de conhecimento (trechos mais relevantes)\n\n${formatContext(chunks)}`,
+        system: `${systemPrompt(lang)}\n\n# Knowledge base (most relevant excerpts)\n\n${formatContext(chunks)}`,
         messages: await convertToModelMessages(history),
         temperature: 0.3,
       });
 
-      writer.merge(toUIMessageStream({ stream: result.stream, sendStart: false }));
+      writer.merge(
+        toUIMessageStream({ stream: result.stream, sendStart: false, onError: (e) => describeError(e, lang) }),
+      );
     },
-    onError: (err) => {
-      console.error(err);
-      return "Deu ruim ao gerar a resposta. Tenta de novo em alguns segundos.";
-    },
+    onError: (e) => describeError(e, lang),
   });
 
   return createUIMessageStreamResponse({ stream });

@@ -4,8 +4,9 @@
     "timestamp": "2026-02-07T19:11:32.486000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450913807491928150",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "TACKLE\nOs tackles pra nós brs em específico tem que ter uma forma diferente dependendo do ping que você tem e da tela em geral, eu me refiro pra fazer isso ser o mais preciso o possível\nEm todo jogo competitivo temos o atraso de tela, que é muito influenciado pelo ping, mas também há só o ''Screen Delay'' normal que é a diferença entre duas telas de duas pessoas jogando um jogo\nNota: Pra você o jogador ta em um lugar e pra ele, ele já tá em outro\n\nErros:\nFicar dentro do jogador pra dar tackle\nDar o tackle muito antecipado na nova att\nNão analisar o movimento de quem ta com a bola\n\nDicas:\nTentar aprender o estilo de marcação do predict\nMantenha uma distância do jogador, pouca distância mas o suficiente\nPerto dele, pressione a saída dele todas as direções com WASD\nOs tackles em predict tem que ser levemente antecipados pelo delay citado acima\nUse o tackle em um timing certo para que conte\n\nDIFERENÇA DE PING EM TACKLE\nAqui vou tentar resumir da melhor maneira\n\nBarco: 119ms Miami \nJomo 60ms Miami \n\n119 - 60 = 59 \n\nA nossa diferença de ping é de 60 Milisegundos, ou seja, pra um Perfect em TOQUINHO cancelar o Q do Jomo, teria que ser um timing de ao menos 60 milisegundos, se você usar antecipado e passar dos 60 milisegundos, exemplo, 90 milisegundos, ainda funcionaria, tenha noção que o tackle as vezes dura mais que a animação dele\n\nE qualquer tackle no Jomo, ou de qualquer um com esse delay em relação a mim, teria que ser desse jeito pra ser preciso\nE você vai ter que analisar sua diferença de ping com quem voce ta marcando, a antecipação em tackle, vai pro perf também, se você ler tudo isso, vai facilitar a explicação pro Perf",
     "attachments": [],
     "embeds": []
   },
@@ -14,9 +15,16 @@
     "timestamp": "2026-02-07T19:15:32.774000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458769873059709148",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Isso é o que eu poderia esperar de uma defesa bem estruturada, onde o meio da grande área é fechado de forma centralizada como um triângulo, sem necessariamente goaltenders, mas tampando ângulo de quem avança do outro lado, coloquei uma situação onde nenhum ponta recua para auxiliar contra o Cm do outro time, então o jogador 1 (azul) ficará atento entre os dois enquanto tampa a visão do 1 (vermelho) considere que nem tudo do jogo é block ou goaltend, esteja pronto para fazer um bom tackle sem sair do centro de perigo do outro ataque",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469773597739323636_image.png",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -24,9 +32,21 @@
     "timestamp": "2026-02-07T19:15:46.382000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458770135656697856",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Na área nunca use o tackle pra fora, porque você perde a jogada muito fácil **APENAS PARA PERF** ou tackle que não faça você perder o ritmo",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469773654815539253_861FD059-C0EC-45F8-AC64-4C0D400AE4E0.png",
+        "filename": "861FD059-C0EC-45F8-AC64-4C0D400AE4E0.png",
+        "content_type": "image/png"
+      },
+      {
+        "file": "manual-def/media/1469773654815539253_BD93A1D7-7D99-4A45-A350-6B287DC775EC.png",
+        "filename": "BD93A1D7-7D99-4A45-A350-6B287DC775EC.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -34,9 +54,16 @@
     "timestamp": "2026-02-07T19:15:53.608000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458770224319827999",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Exemplo de lugar seguro para uasr o tackle de dentro pra fora dentro da área",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469773685123579904_52BFC7F7-D6F3-480A-B51D-82571EFB7101.png",
+        "filename": "52BFC7F7-D6F3-480A-B51D-82571EFB7101.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -44,9 +71,16 @@
     "timestamp": "2026-02-07T19:16:01.477000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458770429081686097",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "E caso dê errado já volte, tenha isso em mente, quando um tackle dá errado, comece a andar pra trás antes mesmo do tackle acabar, pra nao sair do ritmo da jogada",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469773718128562270_Desktop_2026.01.08_-_07.32.15.01.mp4",
+        "filename": "Desktop_2026.01.08_-_07.32.15.01.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -54,9 +88,16 @@
     "timestamp": "2026-02-07T19:16:09.231000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458770429081686097",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "E caso dê errado já volte, tenha isso em mente, quando um tackle dá errado, comece a andar pra trás antes mesmo do tackle acabar, pra nao sair do ritmo da jogada",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469773750651064331_Desktop_2026.01.08_-_07.32.15.01.mp4",
+        "filename": "Desktop_2026.01.08_-_07.32.15.01.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -64,9 +105,16 @@
     "timestamp": "2026-02-07T19:16:14.260000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458771045040394384",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Muitas vezes também o tackle pode ser usado pra fazer goaltend em chute rasteiro (funciona mais em SA) com o tempo posso procurar um exemplo disso, então esse é o importante de não gastar o tackle atoa em jogo, e saber a hora certa de usar",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469773771744215161_C2840CBD-6AC7-4085-BEF6-893688628116.png",
+        "filename": "C2840CBD-6AC7-4085-BEF6-893688628116.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -74,8 +122,9 @@
     "timestamp": "2026-02-07T19:16:19.935000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458771683287502889",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "**Momentos de usar o tackle**\nUma defesa com organização definida\n1 Goaltend\n1 Perf \n1 Tackle \nQual é sua função? se você é o responsável pelo tackle, pode procurar tirar os chutes de bicicleta que fazem com autopasse e dribles dentro da area em geral, se você ta responsavel pelo perf espera um pouco, mas caso ache uma chance perfeita de dar tackle, não exite <#1450903807335858347>, se você é o goaltend, saiba o lugar que você vai ficar, se é na linha ou fora pequena area ou fora apenas da linha",
     "attachments": [],
     "embeds": []
   },
@@ -84,9 +133,16 @@
     "timestamp": "2026-02-07T19:16:36.634000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458771730318233641",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "(Chute que eu falei sobre quem da o tackle)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469773865587576884_Desktop_2026.01.08_-_07.36.21.03.mp4",
+        "filename": "Desktop_2026.01.08_-_07.36.21.03.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -94,8 +150,9 @@
     "timestamp": "2026-02-07T19:17:04.177000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458773681923690538",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Caso seja um gt fora da pequena área (chamado de block também) o seu tackle é mais restrito ainda, mas pode servir para perfs em walls **CURTAS**",
     "attachments": [],
     "embeds": []
   },
@@ -104,9 +161,16 @@
     "timestamp": "2026-02-07T19:17:12.747000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458773808436740107",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "(Exemplo de wall curta)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469774017056473241_Desktop_2026.01.08_-_07.45.55.04.mp4",
+        "filename": "Desktop_2026.01.08_-_07.45.55.04.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -115,6 +179,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "O seu posicionamento é algo decidido por VOCÊ do jeito que você achar melhor, mas essas dicas podem te dar ideia de como fazer um posicionamento útil, até porque geralmente um CM se movimenta de forma mais livre em campo, eu por exemplo de CM me movimento assim, aqui estou passando dicas APENAS defensivas, não tenho intuito ofensivo nesse servidor, no máximo ⁠drible ⁠playmake que ainda tenho que fazer\nExemplos são exemplos então siga de acordo com o ritmo do jogo\nE como ele flui, ler o jogo e suas necessidades é mais importante que qualquer coisa, cada time precisa ser enfrentado de uma forma diferente",
     "attachments": [],
     "embeds": []
@@ -124,9 +189,16 @@
     "timestamp": "2026-02-07T19:17:53.356000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458776848002580500",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Melhor goaltend em linha pra servidor SA (timing certo)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469774187382964489_Desktop_2026.01.08_-_07.57.05.05.mp4",
+        "filename": "Desktop_2026.01.08_-_07.57.05.05.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -135,6 +207,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "Eu sei que foi cabeçada mas é porque o bolacha é um mobile negro que n tem botao de passe no sls mobile dele, mas isso funciona com qualquer chute alto\nCaso venha rasteira não acho que tenha segredo né\nSegura botão esquerdo (botão de chute) e anda, para apenas na direção da bola assim como a dividida",
     "attachments": [],
     "embeds": []
@@ -145,6 +218,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": "1469774187382964489",
+    "forwarded": false,
     "content": "Explicação: A bola dá tp quando você tá caindo, então o pulo não é objetivo ao ponto mais alto, e sim pra fazer TP\nNão acho que tenha mais algo pra eu dizer",
     "attachments": [],
     "embeds": []
@@ -154,9 +228,16 @@
     "timestamp": "2026-02-07T19:18:45.675000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450915446260764865",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "O tackle do perf (que eu uso) tem intenção de ser sempre induzido a ser antecipado, eu digo, manter distancia de quem vai dar perf, ainda sem acertar a pessoa em cheio, nas duas telas, por isso indução a ser antecipado, pra contar em aparecer nas duas telas em comum, e quanto maior seu ping, mais antecipado, e sempre depende a diferença, no clip q eu vou mandar eu fiz certo ai, eu tava no prime do meu perf, mas não se limite a isso, eu tive sorte e pude relaxar pra dar o perf pq a wall dele foi bem ruim, e não tenho mais clips de perf, mas você consegue ver um pouco da teoria",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469774406824890602_Video_sem_titulo_Feito_com_o_Clipchamp_24.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_24.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -164,9 +245,16 @@
     "timestamp": "2026-02-07T19:18:52.455000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450948148707987479",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Perf basico em EU (190ms)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469774435262271774_Video_sem_titulo_Feito_com_o_Clipchamp_64.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_64.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -174,9 +262,16 @@
     "timestamp": "2026-02-07T19:20:33.536000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458984867596341352",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "TP Air básica SA",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469774859226845185_Video_sem_titulo_Feito_com_o_Clipchamp_2.mov",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_2.mov",
+        "content_type": "video/quicktime"
+      }
+    ],
     "embeds": []
   },
   {
@@ -184,9 +279,16 @@
     "timestamp": "2026-02-07T19:20:40.516000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1451376633519931465",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "TP Air em Oceania (400ms)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469774888502825123_Video_sem_titulo_Feito_com_o_Clipchamp_65.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_65.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -194,9 +296,16 @@
     "timestamp": "2026-02-07T19:20:48.453000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1463267844614525180",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Dividida em EU (160MS)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469774921793016070_Video_Project_3.mp4",
+        "filename": "Video_Project_3.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -204,9 +313,16 @@
     "timestamp": "2026-02-07T19:21:14.380000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450937381153935526",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Fiz uma antecipação muito exagerada mas realmente foi planejado eu esperava que ele iria fazer isso, se for fazer algo igual pode antecipar menos, MAS eu tava com 190ms",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775030538731663_Video_sem_titulo_Feito_com_o_Clipchamp_62.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_62.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -214,9 +330,16 @@
     "timestamp": "2026-02-07T19:21:20.979000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450947632271724698",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Não mantive perto dele mas na tela dele eu tava mais perto do que na minha, porque eu tava com 190ms, é a mesma scrim do clip de cima, então eu abusei do delay + predictei o drible dele pra trás que muitos atacantes fazem isso",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775058217079100_Video_sem_titulo_Feito_com_o_Clipchamp_63.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_63.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -224,9 +347,16 @@
     "timestamp": "2026-02-07T19:21:42.453000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458783297965527150",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Playmake é você saber sincronizar com seu time e subir fluindo com passes, devoluções e ajudar o avanço do ataque, condução de bola é essencial, noção de jogo é obrigatória, e visão de jogo é crucial, nesse clip eu pego a bola, olho um pouco pra minha esquerda, mas ia tomar tackle do Loki e vi que o  Tremor tava livre na direita pra um passe rasteiro adiantado (ele tava com ping alto então era necessário passar adiantado)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775148285432037_Video_sem_titulo_Feito_com_o_Clipchamp_5.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_5.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -234,9 +364,16 @@
     "timestamp": "2026-02-07T19:21:48.056000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458783429637177397",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Quando ele vai pegar a bola eu ja me posiciono indo pro meio pra dar opção a ele",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775171786248473_33F95AB8-A133-4697-BCBE-AC36F7E4F23D.png",
+        "filename": "33F95AB8-A133-4697-BCBE-AC36F7E4F23D.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -244,9 +381,16 @@
     "timestamp": "2026-02-07T19:21:52.593000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458783532007817420",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Quando faço o toquinho pode se notar que eu olho todo o campo enquanto a bola tá fora do meu pé pra mapear",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775190815932578_D6FBC72A-7587-4AD1-886C-625DFF4C19B1.png",
+        "filename": "D6FBC72A-7587-4AD1-886C-625DFF4C19B1.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -254,9 +398,16 @@
     "timestamp": "2026-02-07T19:21:56.991000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458783532007817420",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Quando faço o toquinho pode se notar que eu olho todo o campo enquanto a bola tá fora do meu pé pra mapear",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775209262485597_D6FBC72A-7587-4AD1-886C-625DFF4C19B1.png",
+        "filename": "D6FBC72A-7587-4AD1-886C-625DFF4C19B1.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -265,6 +416,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "^ Como eu não achei ninguém de primeira decidi segurar a bola no meu pé pra seguir a jogada e não tinha marcação em mim",
     "attachments": [],
     "embeds": []
@@ -274,9 +426,16 @@
     "timestamp": "2026-02-07T19:22:12.659000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458783827764973599",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "O kenpachi daí desceu pra dar opção mas como era EU, eu passei baixo, mas ele não esperava e por sorte eu tinha o tremor bem posicionado que pegou a bola",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775274978578483_A1F1F3E3-2FF4-438A-85E3-196FA4F2F173.png",
+        "filename": "A1F1F3E3-2FF4-438A-85E3-196FA4F2F173.png",
+        "content_type": "image/webp"
+      }
+    ],
     "embeds": []
   },
   {
@@ -284,9 +443,16 @@
     "timestamp": "2026-02-07T19:22:34.362000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458783909880926208",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "E por ter sido um passe fraco, na tela do tremor o passe foi quase perfeito pra ele",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775366007685292_FFDBB421-59D7-40CC-8A02-3516FC68CC79.png",
+        "filename": "FFDBB421-59D7-40CC-8A02-3516FC68CC79.png",
+        "content_type": "image/webp"
+      }
+    ],
     "embeds": []
   },
   {
@@ -294,9 +460,16 @@
     "timestamp": "2026-02-07T19:23:03.382000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458784497343397929",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Aqui eu fui ajudar a conclusão, que como CM eu vi uma situação perfeita da zaga deles mal posicionada e um espaço gigante pelo meio pra avançar sem marcação, e eu só precisei me aproximar um pouco pra não ter risco de GT",
+    "attachments": [
+      {
+        "file": "manual-def/media/1469775487726387304_Video_sem_titulo_Feito_com_o_Clipchamp_6.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_6.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -305,6 +478,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "Meu drible nesse caso foi básico só pra tirar a marcação de mim\nE forçar eles a me deixarem livre pra pensar\nDepois vou ver de clipar algumas coisas que eu faço em jogo é que eu realmente não sou de clipar playmake, mas por esse server é melhor eu fazer isso",
     "attachments": [],
     "embeds": []
@@ -314,10 +488,19 @@
     "timestamp": "2026-02-07T19:24:33.063000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450946888554778877",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "https://cdn.discordapp.com/attachments/1441138898209079366/1441230724211671060/Desktop_2025.09.24_-_20.56.27.36.mp4?ex=6943f9f5&is=6942a875&hm=f84bd78e2ab161bd354174cd87a2066647ba19a8ddcde8261c9f40d7aef135bd&\n\nUm pouco de como eu faço tackle em situação 1v1 em SA geralmente",
     "attachments": [],
-    "embeds": []
+    "embeds": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1441138898209079366/1441230724211671060/Desktop_2025.09.24_-_20.56.27.36.mp4?ex=6943f9f5&is=6942a875&hm=f84bd78e2ab161bd354174cd87a2066647ba19a8ddcde8261c9f40d7aef135bd&",
+        "title": null,
+        "description": null,
+        "image": null,
+        "video": "https://cdn.discordapp.com/attachments/1441138898209079366/1441230724211671060/Desktop_2025.09.24_-_20.56.27.36.mp4?ex=6b155b75&is=6b1409f5&hm=eb67a020f838863afe9d3b24a3be50b581df8e53e032f5495bf8758bdbee27d0&"
+      }
+    ]
   },
   {
     "id": "1469776036278435852",
@@ -325,6 +508,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "# FEITO PELO BARCO",
     "attachments": [],
     "embeds": []
@@ -334,9 +518,16 @@
     "timestamp": "2026-02-08T12:40:32.228000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450913654387249256",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Tech: Perf AnyReg \n-# Ajuste de acordo com o ping e posicionamento, o texto está em <#1450904194922840207> para entender perfeitamente.",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470036578310160404_Video_sem_titulo_Feito_com_o_Clipchamp_61.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_61.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -344,8 +535,9 @@
     "timestamp": "2026-02-08T12:40:38.235000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450914089818652762",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "^ Explicação extra\nO vídeo foi gravado em Europa e eu estava com 190ms, então posso abusar do ''tackle infinito'' que o ping alto me proporciona por ter delay e a animação do meu tackle chegar de forma atrasada na tela do Kanan, então caso eu errasse eu ainda tinha chance de acertar caso depois da animação do tackle acabasse eu continuasse andando na direção que o Kanan foi, veja no clip",
     "attachments": [],
     "embeds": []
   },
@@ -354,8 +546,9 @@
     "timestamp": "2026-02-08T12:40:43.326000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450915122712416266",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "^ Explicação extra\nEu me distancio da pessoa que vai fazer wall para fazer um tackle muito antecipado, o mais antecipado possível, ainda mais quando é fora de região, e assim acertar em cheio nas duas telas, e por isso mexo minha câmera desse jeito estranho",
     "attachments": [],
     "embeds": []
   },
@@ -364,29 +557,59 @@
     "timestamp": "2026-02-08T12:40:52.066000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450905801756774571",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "https://cdn.discordapp.com/attachments/1417906625775144981/1448413597955784794/Video_sem_titulo_Feito_com_o_Clipchamp_52.mp4?ex=6943bd87&is=69426c07&hm=bbda61b6d1c2238f8bf917441498bac1078e6fa43ee21df1ec212be209b7ee40&\n\nTech: TP GT AnyReg \n-# Também funciona com cabeceio porém é menos móvel",
     "attachments": [],
-    "embeds": []
+    "embeds": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1417906625775144981/1448413597955784794/Video_sem_titulo_Feito_com_o_Clipchamp_52.mp4?ex=6943bd87&is=69426c07&hm=bbda61b6d1c2238f8bf917441498bac1078e6fa43ee21df1ec212be209b7ee40&",
+        "title": null,
+        "description": null,
+        "image": null,
+        "video": "https://cdn.discordapp.com/attachments/1417906625775144981/1448413597955784794/Video_sem_titulo_Feito_com_o_Clipchamp_52.mp4?ex=6b151f07&is=6b13cd87&hm=ed6119052247acd1d5a4f14e22440cd3e184d718b677f841a763aa690c9399ec&"
+      }
+    ]
   },
   {
     "id": "1470036679317258415",
     "timestamp": "2026-02-08T12:40:56.310000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450905893494456351",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "https://cdn.discordapp.com/attachments/1417906625775144981/1448410934174548038/Video_sem_titulo_Feito_com_o_Clipchamp_50.mp4?ex=6943bb0c&is=6942698c&hm=b9431d4c700677d1a725cfea999d485546244d9eb3b037fc4fb527626857a16b&\n\nTech: TP GT + BallHeld AnyReg",
     "attachments": [],
-    "embeds": []
+    "embeds": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1417906625775144981/1448410934174548038/Video_sem_titulo_Feito_com_o_Clipchamp_50.mp4?ex=6943bb0c&is=6942698c&hm=b9431d4c700677d1a725cfea999d485546244d9eb3b037fc4fb527626857a16b&",
+        "title": null,
+        "description": null,
+        "image": null,
+        "video": "https://cdn.discordapp.com/attachments/1417906625775144981/1448410934174548038/Video_sem_titulo_Feito_com_o_Clipchamp_50.mp4?ex=6b151c8c&is=6b13cb0c&hm=772893cd4d41f28412d8749e7ef55514c651d4c7edd9d38c6918035501f0d708&"
+      }
+    ]
   },
   {
     "id": "1470036711093440673",
     "timestamp": "2026-02-08T12:41:03.886000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1463270085442670615",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Primeira parte a entender do goaltend é sobre uma teoriazinha que todos os defensores comp do jogo usam até hoje, as linhas que são contadas dentro da área +- assim (considere apenas a distância quando se acostumar)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470036711093440673_image.png",
+        "filename": "image.png",
+        "content_type": "image/png"
+      },
+      {
+        "file": "manual-def/media/1470036711093440673_Sem_titulo.png",
+        "filename": "Sem_titulo.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -394,9 +617,21 @@
     "timestamp": "2026-02-08T12:41:08.142000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1463270085442670615",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Primeira parte a entender do goaltend é sobre uma teoriazinha que todos os defensores comp do jogo usam até hoje, as linhas que são contadas dentro da área +- assim (considere apenas a distância quando se acostumar)",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470036728944398528_image.png",
+        "filename": "image.png",
+        "content_type": "image/png"
+      },
+      {
+        "file": "manual-def/media/1470036728944398528_Sem_titulo.png",
+        "filename": "Sem_titulo.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -405,6 +640,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "Vou dizer algumas médias de linhas por ping \n\n1-50ms > 2 linhas\n50-70ms > 2 - 2,5 linhas\n80-130ms > 2,5 - 3 linhas\n150ms > 3 linhas (pequena chance de funcionar com 2 ou 2,5 ainda)\n_\nPorém não limite o goaltend apenas a isso, como mostrei anteriormente, o TP GT te possibilita fazer o goaltend normal (2 linhas) em qualquer região sem tomar ghosts\nPorém eu colocaria limites, que por exemplo, com 200ms+ o goaltend é feito na linha por recomendação própria minha\n_\nO TP Gt pode ser feito de uma forma simples em qualquer região, mas para funcionar, você deve estar CAINDO no chão, caso você esteja com +200ms se você ficar no chão também funciona",
     "attachments": [],
     "embeds": []
@@ -414,9 +650,16 @@
     "timestamp": "2026-02-08T12:41:26.456000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1463271342622380173",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "^ Manter essa animação com +200ms",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470036805759013110_image.png",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
     "embeds": []
   },
   {
@@ -425,6 +668,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "pelo menos por alguns milisegundos\nO suficiente certo?\nNunca com exagero\nNunca muito abaixo\n⁠posicionamento⁠ Aqui se é dado um exemplo do TP GT\nSó que em SA\n^ Melhor goaltend pra SA",
     "attachments": [],
     "embeds": []
@@ -434,9 +678,16 @@
     "timestamp": "2026-02-08T12:42:23.795000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1463271816834449563",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Um instante antes da bola dar tp em mim",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470037046256206069_image.png",
+        "filename": "image.png",
+        "content_type": "image/webp"
+      }
+    ],
     "embeds": []
   },
   {
@@ -445,6 +696,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "O TP realmente pode vir de muito longe\nmesmo com ping baixo",
     "attachments": [],
     "embeds": []
@@ -455,6 +707,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "Mas enfim, é basicamente isso, não sei se tem mais algo pra explicar, goaltend é algo bem simples, mas em resumo\n\n# PILARES DO GOALTEND\n* Noção de linhas\n* Usar alguma das animações (Cabeçada, voleio ou ball held) \n* Timing do pulo de acordo com o ping \n\n# Alguns conceitos\nA bola só da tp quando você tá caindo, caso contrário será sorte ou pulo normal\nQuando o ping está muito alto você deve ficar no chão com timing bom para dar o tp\nQuando você está nas linhas certas com um ping consideravelmente baixo, a bola SEMPRE vai dar tp, qualquer chute, a não ser que seja realmente um chute alto",
     "attachments": [],
     "embeds": []
@@ -464,20 +717,45 @@
     "timestamp": "2026-02-08T12:43:23.240000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450904705306984460",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "https://medal.tv/games/roblox/clips/lzDwvaZOcj1MapAf3?invite=cr-MSxkR2IsMjE2NTA3NDg5&v=0\n\nTech: TP Air W + Mobility OnReg only",
     "attachments": [],
-    "embeds": []
+    "embeds": [
+      {
+        "url": "https://medal.tv/games/roblox/clips/lzDwvaZOcj1MapAf3?invite=cr-MSxkR2IsMjE2NTA3NDg5&v=0",
+        "title": "Untitled - Clipped Roblox with Medal.tv",
+        "description": "26 Views - Watch Untitled by Knappe and millions of other Roblox videos on Medal. #roblox, #fifasuperleaguesoccer",
+        "image": "https://cdn.medal.tv/ugcc/content-thumbnail/9oAKOStcdMOJdywiZHbbQQ-0.jpg?auth=exp=1766014200~data=MjE2NTA3NDg5LGx6RHd2YVpPY2oxTWFwQWYzLDFlMkFkNkVPYUUsLTE~hmac=bd0af913b477bd740fd88004aeb892ce74d41ce6266082ba0778fc4b08098cad&width=1280",
+        "video": "https://medal.tv/api/content/lzDwvaZOcj1MapAf3/socialVideoUrl?v=15.35"
+      }
+    ]
   },
   {
     "id": "1470037313487634720",
     "timestamp": "2026-02-08T12:43:27.508000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1450905098493624532",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "https://cdn.discordapp.com/attachments/1417906625775144981/1448411942170398886/Video_sem_titulo_Feito_com_o_Clipchamp_51.mp4?ex=6943bbfd&is=69426a7d&hm=8d4503e6eca8124bd5bbba83908f6fb78be654b075f3efe94c485ef172464a4b&\nhttps://cdn.discordapp.com/attachments/1416885243062784103/1450644294804177017/Video_sem_titulo_Feito_com_o_Clipchamp_60.mp4?ex=6943f207&is=6942a087&hm=69be5322fb13eb215dd7ec9179cbfc563c91af0d62c0570190cedc7c0ccd5973&\n\nTech: TP Air + Ball Held AnyReg \n-# Timing ajsutado de acordo com regiao",
     "attachments": [],
-    "embeds": []
+    "embeds": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1417906625775144981/1448411942170398886/Video_sem_titulo_Feito_com_o_Clipchamp_51.mp4?ex=6943bbfd&is=69426a7d&hm=8d4503e6eca8124bd5bbba83908f6fb78be654b075f3efe94c485ef172464a4b&",
+        "title": null,
+        "description": null,
+        "image": null,
+        "video": "https://cdn.discordapp.com/attachments/1417906625775144981/1448411942170398886/Video_sem_titulo_Feito_com_o_Clipchamp_51.mp4?ex=6b151d7d&is=6b13cbfd&hm=e34472115ca8fc194011a2e3fdf0855a41b7e6ef19739f093970601b4dfa158c&"
+      },
+      {
+        "url": "https://cdn.discordapp.com/attachments/1416885243062784103/1450644294804177017/Video_sem_titulo_Feito_com_o_Clipchamp_60.mp4?ex=6943f207&is=6942a087&hm=69be5322fb13eb215dd7ec9179cbfc563c91af0d62c0570190cedc7c0ccd5973&",
+        "title": null,
+        "description": null,
+        "image": null,
+        "video": "https://cdn.discordapp.com/attachments/1416885243062784103/1450644294804177017/Video_sem_titulo_Feito_com_o_Clipchamp_60.mp4?ex=6b155387&is=6b140207&hm=6e0d6cdf9db7162d293d06b39631191567a157d7e5fb2e74657247a17057509b&"
+      }
+    ]
   },
   {
     "id": "1470037354986340445",
@@ -485,6 +763,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "TP Air consiste em você colocar sua hitbox exatamente aonde a bola vai cair, e fazer um pulo antecipado de acordo com o ping, amanhã envio algo mais explicativo",
     "attachments": [],
     "embeds": []
@@ -494,9 +773,16 @@
     "timestamp": "2026-02-08T12:43:52.153000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1459265517796987016",
+    "reply_to": null,
+    "forwarded": true,
     "content": "",
-    "attachments": [],
+    "attachments": [
+      {
+        "file": "manual-def/media/1470037416856522833_image.png",
+        "filename": "image.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -504,9 +790,16 @@
     "timestamp": "2026-02-08T12:43:57.163000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1459266805393658051",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Pulo antecipado por necessidade: Servidor europeu\nCálculo aproximado\n\nSeu melhor ping + 30ms + Diferença de ping entre seu melhor ping e o que você tá jogando\n\nExemplo\n\nBarco europa\n17 + 30 + (17-167) = T\n47 + 150 = T\n197ms de antecipação +- \n130, 140, 150ms ainda seriam possiveis, mas 197 é garantido caso você pule nesse timing você vencer a tp air, claro, caso você esteja contra alguém que faz tp air, vence quem antecipa mais\n\nOu use também somente a antecipação usada comumente (30-40ms)\nVou usar como exemplo 40\n40 + 150 = T\n190 = T \nNão mudaria muito",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470037437869981728_924BD221-5A19-4FBB-BE5D-F1CF35A9A14E.png",
+        "filename": "924BD221-5A19-4FBB-BE5D-F1CF35A9A14E.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -514,9 +807,16 @@
     "timestamp": "2026-02-08T12:44:02.895000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1459266805393658051",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Pulo antecipado por necessidade: Servidor europeu\nCálculo aproximado\n\nSeu melhor ping + 30ms + Diferença de ping entre seu melhor ping e o que você tá jogando\n\nExemplo\n\nBarco europa\n17 + 30 + (17-167) = T\n47 + 150 = T\n197ms de antecipação +- \n130, 140, 150ms ainda seriam possiveis, mas 197 é garantido caso você pule nesse timing você vencer a tp air, claro, caso você esteja contra alguém que faz tp air, vence quem antecipa mais\n\nOu use também somente a antecipação usada comumente (30-40ms)\nVou usar como exemplo 40\n40 + 150 = T\n190 = T \nNão mudaria muito",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470037461911470161_924BD221-5A19-4FBB-BE5D-F1CF35A9A14E.png",
+        "filename": "924BD221-5A19-4FBB-BE5D-F1CF35A9A14E.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -524,9 +824,21 @@
     "timestamp": "2026-02-08T12:44:10.968000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1459267605180190903",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Ex",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470037495772086436_BE68645E-B52F-4BFE-A0E0-DC7E7BB5C65D.png",
+        "filename": "BE68645E-B52F-4BFE-A0E0-DC7E7BB5C65D.png",
+        "content_type": "image/png"
+      },
+      {
+        "file": "manual-def/media/1470037495772086436_8D21A1D3-1BE8-4D61-8F40-387502DF45D4.png",
+        "filename": "8D21A1D3-1BE8-4D61-8F40-387502DF45D4.png",
+        "content_type": "image/webp"
+      }
+    ],
     "embeds": []
   },
   {
@@ -534,10 +846,19 @@
     "timestamp": "2026-02-08T12:44:20.207000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1459268412906930421",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "https://cdn.discordapp.com/attachments/1451376582492160010/1451376632597053470/Video_sem_titulo_Feito_com_o_Clipchamp_65.mp4?ex=69624b92&is=6960fa12&hm=4ed8d7b30cb9095e66bbb75aa85ae56116f19c92be941f8eb275387e80f9e3d8&",
     "attachments": [],
-    "embeds": []
+    "embeds": [
+      {
+        "url": "https://cdn.discordapp.com/attachments/1451376582492160010/1451376632597053470/Video_sem_titulo_Feito_com_o_Clipchamp_65.mp4?ex=69624b92&is=6960fa12&hm=4ed8d7b30cb9095e66bbb75aa85ae56116f19c92be941f8eb275387e80f9e3d8&",
+        "title": null,
+        "description": null,
+        "image": null,
+        "video": "https://cdn.discordapp.com/attachments/1451376582492160010/1451376632597053470/Video_sem_titulo_Feito_com_o_Clipchamp_65.mp4?ex=6b155a92&is=6b140912&hm=13b4dc8336a17ee98644b9d9bf881003e46acaa38c3269c51ab30ac1b87604dd&"
+      }
+    ]
   },
   {
     "id": "1470037593633853584",
@@ -545,6 +866,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "Exemplo de TP Air com ping severamente alto, fiz um pulo bem antecipado, não consegui pegar o timing exato pq o clipchamp ta bugado, mas passou dos 300ms, porque meu ping nesse servidor era 430ms\nE se você for analisar, eu tive que ajustar um pouco meu posicionamento\nNO MEIO DO PULO\nIsso so foi possivel porque meu ping tava muito alto\nEntão uns pequenos ajustes no meio do pulo não tem problema\nJá que o seu pulo só conta na tela de alguém depois do seu delay de milisegundos passar\nMeu pulo só apareceu na tela deles depois de 400ms\nMas eu fiz muito antes do que eles viram",
     "attachments": [],
     "embeds": []
@@ -554,8 +876,9 @@
     "timestamp": "2026-02-08T12:44:39.072000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1459270108214988902",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "RESUMO\n\n3 Pilares da TP Air\n* Costume com velocidade da bola e distancia que a bola anda (para se posicionar)\n* Timing antecipado, não muito exigente mas saiba o conceito\n* Noção minima sobre diferença de ping pra conseguir ganhar de alguem que tambem faz tp air\n\nAlguns conceitos: \n* Ganha a tp air quem pula de forma mais antecipada, poderia muito bem fazer um clipe ganhando com 400ms vs algm com  50ms fazendo tp air os dois, a diferença? meu timing seria absurdamente antecipado, 400-500ms depois disso dificilmente sequer contaria\n* Sim é possivel fazer a tp air com: Pulo normal, bicicleta, voleio, cabeçada, ball hold e rasteira + pulo, mas em Off-reg (100ms+) as que mais valem a pena são cabeçada, voleio e ball hold, por conta do delay, que caso eu faça uma bicicleta, rasteira com salto ou isolada alta comum, talvez eu só pegue a bola e solte ela",
     "attachments": [],
     "embeds": []
   },
@@ -564,8 +887,9 @@
     "timestamp": "2026-02-08T12:45:24.052000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458765806262554765",
-    "content": "",
+    "reply_to": null,
+    "forwarded": true,
+    "content": "Tô aprendendo algo que percebi, tem gente que já faz, mas basicamente é pegar a dividida com TP parecido com TP GT \nExplicar a mecânica mais ou menos:\nQuando a bola tá vindo, e você tem distância curta dela pros lados, você pode parar exatamente aonde ela tá, e a distância frontal vai depender do ping que você, tá, como eu ainda não dominei 100% não vou explicar tudo sem saber direito, mas vou enviar um clip disso",
     "attachments": [],
     "embeds": []
   },
@@ -574,9 +898,16 @@
     "timestamp": "2026-02-08T12:45:29.657000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458766227756290304",
+    "reply_to": null,
+    "forwarded": true,
     "content": "",
-    "attachments": [],
+    "attachments": [
+      {
+        "file": "manual-def/media/1470037825817677953_Video_sem_titulo_Feito_com_o_Clipchamp_4.mp4",
+        "filename": "Video_sem_titulo_Feito_com_o_Clipchamp_4.mp4",
+        "content_type": "video/mp4"
+      }
+    ],
     "embeds": []
   },
   {
@@ -585,6 +916,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "^^^ Eu tava com 160Ms e o passe veio diretamente em mim, só precisei parar aonde a bola ia parar antes e segurar botão de chute, pelo o que eu percebi com o C travado a hitbox abrange uma área maior\nMas claro de frente, de lado nem faria sentido",
     "attachments": [],
     "embeds": []
@@ -594,9 +926,16 @@
     "timestamp": "2026-02-08T12:46:33.042000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458766724814999605",
+    "reply_to": null,
+    "forwarded": true,
     "content": "",
-    "attachments": [],
+    "attachments": [
+      {
+        "file": "manual-def/media/1470038091673637064_8DBD2258-C83E-4ED5-B8F3-198D7505A889.png",
+        "filename": "8DBD2258-C83E-4ED5-B8F3-198D7505A889.png",
+        "content_type": "image/webp"
+      }
+    ],
     "embeds": []
   },
   {
@@ -604,9 +943,16 @@
     "timestamp": "2026-02-08T12:47:02.855000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458767529500737577",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "^^^^^^ Funciona pra parar Tp Pass em qualquer região, critério minimo:\n1-40ms: 2 linhas\n50-80ms: 2,5 linhas\n100ms+: 2,5 - 3 linhas",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470038216718553108_745C5A61-C8A7-418E-B0BA-004FD4CFC395.png",
+        "filename": "745C5A61-C8A7-418E-B0BA-004FD4CFC395.png",
+        "content_type": "image/webp"
+      }
+    ],
     "embeds": []
   },
   {
@@ -614,9 +960,16 @@
     "timestamp": "2026-02-08T12:47:32.695000+00:00",
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
-    "reply_to": "1458767771432128674",
-    "content": "",
-    "attachments": [],
+    "reply_to": null,
+    "forwarded": true,
+    "content": "^^^ Momento exato que eu parei  \n+- 3 linhas",
+    "attachments": [
+      {
+        "file": "manual-def/media/1470038341876584663_2AB924D8-C3B4-4ED6-A308-D1DC41DDB4A0.png",
+        "filename": "2AB924D8-C3B4-4ED6-A308-D1DC41DDB4A0.png",
+        "content_type": "image/png"
+      }
+    ],
     "embeds": []
   },
   {
@@ -625,6 +978,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": "1469772589898531020",
+    "forwarded": false,
     "content": "recomendo começar por aqui",
     "attachments": [],
     "embeds": []
@@ -635,6 +989,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": "1469775863875768351",
+    "forwarded": false,
     "content": "aqui também é muito interessante no começo",
     "attachments": [],
     "embeds": []
@@ -645,6 +1000,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "# FEITO PELO BARCO",
     "attachments": [],
     "embeds": []
@@ -655,6 +1011,7 @@
     "author": "𝚟𝚎𝚝𝚎𝚛𝚊𝚗",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "<@&1469026704071590079> <@&1469788656217624587> <@&1469901521637609653> manual da defesa ta atualizado",
     "attachments": [],
     "embeds": []
@@ -665,6 +1022,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "Caso alguém tenha duvidas sobre qualquer coisa me envie DM, e caso precise que eu auxilie em servidor privado fale comigo pois minha disponibilidade anda baixa nos ultimos tempos",
     "attachments": [],
     "embeds": []
@@ -675,6 +1033,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "MELHORES RESOLUÇÕES (Minha opinião)\n1600x900\n1280x720",
     "attachments": [],
     "embeds": []
@@ -685,6 +1044,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": "1470037295586345224",
+    "forwarded": false,
     "content": "https://www.youtube.com/watch?v=imn-bz3JR3s&feature=youtu.be\nLeve atualização à TP Air OnReg, com o FOV que eu uso e de uma maneira que seja mais visível a forma correta",
     "attachments": [],
     "embeds": [
@@ -703,6 +1063,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "A thumbnail não importa.",
     "attachments": [],
     "embeds": []
@@ -713,6 +1074,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": "1470043625470558313",
+    "forwarded": false,
     "content": "^ A cabeçada sim importa nesse caso, mas também pode ser usado com voleio",
     "attachments": [],
     "embeds": []
@@ -723,6 +1085,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": "1470036578310160404",
+    "forwarded": false,
     "content": "Agora que o Bug do tackle não existe mais, não precisa se preocupar com isso mais também",
     "attachments": [],
     "embeds": []
@@ -733,6 +1096,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": "1470043625470558313",
+    "forwarded": false,
     "content": "^ Sobre fazer a TP Air com outros metodos, como o Bug de Ball Hold, o posicionamento será o mesmo, mas eu não diria que seja mais efetivo que cabeçada ou voleio",
     "attachments": [],
     "embeds": []
@@ -743,6 +1107,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "(A tp air em si é o pulo antecipado no ponto de colisão antecipado com seu personagem)",
     "attachments": [],
     "embeds": []
@@ -753,6 +1118,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "Então até com bicicleta, domínio normal, ela funciona",
     "attachments": [],
     "embeds": []
@@ -763,6 +1129,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "Quando eu lembrar de algo eu volto aqui",
     "attachments": [],
     "embeds": []
@@ -773,6 +1140,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": ".",
     "attachments": [],
     "embeds": []
@@ -783,6 +1151,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": ".",
     "attachments": [],
     "embeds": []
@@ -793,6 +1162,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": ".",
     "attachments": [],
     "embeds": []
@@ -803,6 +1173,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": ".",
     "attachments": [],
     "embeds": []
@@ -813,6 +1184,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "E voltando, caso tenha alguma dúvida, me envie uma DM, e se precisar de ajuda em servidor privado, só posso aos fins de semana",
     "attachments": [],
     "embeds": []
@@ -823,6 +1195,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "* Mais um pouco de TP Air, nada significativo",
     "attachments": [
       {
@@ -839,6 +1212,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "TP AIR EM WALL PASSE (120ms)",
     "attachments": [
       {
@@ -855,6 +1229,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "<@&1469901521637609653> <@&1469788656217624587> se vocês sentirem alguma diferença mecânica no jogo em relação ao que eu postei anteriormente e os dias de hoje por favor me avise que eu vou tentar adaptar o mais rápido >>possível<<",
     "attachments": [],
     "embeds": []
@@ -865,6 +1240,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "^ Peço que me enviem clips do que estar possivelmente acontecendo também.",
     "attachments": [],
     "embeds": []
@@ -875,6 +1251,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "9v9",
     "attachments": [],
     "embeds": []
@@ -885,6 +1262,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "<@&1469788656217624587>",
     "attachments": [],
     "embeds": []
@@ -895,6 +1273,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "REACH TACKLE 9V9",
     "attachments": [
       {
@@ -911,6 +1290,7 @@
     "author": "heike",
     "pinned": false,
     "reply_to": null,
+    "forwarded": false,
     "content": "PING +- ALTO REACH TACKLE 9V9",
     "attachments": [
       {

@@ -26,6 +26,8 @@ const data = index as Index;
 export const EMBEDDING_MODEL = data.model || "gemini-embedding-001";
 export const EMBEDDING_DIMENSIONS = data.dimensions || 768;
 
+export const isIndexEmpty = () => data.chunks.length === 0;
+
 export type Retrieved = Omit<Chunk, "embedding"> & { score: number };
 
 /** Busca os trechos da base mais parecidos com a pergunta. */
@@ -48,14 +50,14 @@ export async function retrieve(query: string, k = 6, minScore = 0.45): Promise<R
 }
 
 export function formatContext(chunks: Retrieved[]): string {
-  if (!chunks.length) return "(nenhum trecho relevante encontrado na base)";
+  if (!chunks.length) return "(no relevant excerpt found in the knowledge base)";
   return chunks
     .map((c, i) => {
       const videos = c.videos.length
-        ? `\nVídeos: ${c.videos.map((v) => `[${v.title}](${v.url})`).join(", ")}`
+        ? `\nVideos: ${c.videos.map((v) => `[${v.title}](${v.url})`).join(", ")}`
         : "";
-      const autor = c.author ? ` — por ${c.author}` : "";
-      return `[${i + 1}] ${c.title} › ${c.section} (posição: ${c.position}${autor})\n${c.text}${videos}`;
+      const autor = c.author ? ` — by ${c.author}` : "";
+      return `[${i + 1}] ${c.title} › ${c.section} (position: ${c.position}${autor})\n${c.text}${videos}`;
     })
     .join("\n\n---\n\n");
 }
