@@ -1,0 +1,26 @@
+# dependências e build
+/node_modules
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.DS_Store
+npm-debug.log*
+
+# segredos (o .env.example pode ir pro git)
+.env*
+!.env.example
+
+# Mídia do Discord: imagens são versionadas, vídeos não
+raw/**/media/*.mp4
+raw/**/media/*.mov
+raw/**/media/*.webm
+raw/**/media/*.mkv
+raw/**/media/*.avi
+raw/**/media/*.m4v
+raw/**/media/*.part
+
+# pacotes temporários
+*.tgz

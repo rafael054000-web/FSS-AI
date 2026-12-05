@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0f1412;
+  --sidebar: #0b0f0d;
+  --panel: #18201c;
+  --bubble: #222c27;
+  --hover: #1d2621;
+  --border: #26302b;
+  --fg: #e8efeb;
+  --muted: #8a978f;
+  --accent: #3ddc84;
+  --accent-soft: rgba(61, 220, 132, 0.12);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+::selection { background: var(--accent-soft); }
+
+* { scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+
+/* Markdown das respostas */
+.prose-fss { font-size: 15px; line-height: 1.7; overflow-wrap: anywhere; }
+.prose-fss > * + * { margin-top: 0.75em; }
+.prose-fss h1, .prose-fss h2, .prose-fss h3 { font-weight: 600; line-height: 1.3; margin-top: 1.2em; }
+.prose-fss h1 { font-size: 1.3em; }
+.prose-fss h2 { font-size: 1.15em; }
+.prose-fss h3 { font-size: 1.05em; }
+.prose-fss ul { list-style: disc; padding-left: 1.4em; }
+.prose-fss ol { list-style: decimal; padding-left: 1.4em; }
+.prose-fss li + li { margin-top: 0.3em; }
+.prose-fss li::marker { color: var(--accent); }
+.prose-fss strong { color: #fff; font-weight: 600; }
+.prose-fss a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.prose-fss code { font-family: var(--font-geist-mono); font-size: 0.88em; background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 0.1em 0.35em; }
+.prose-fss pre { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 1em; overflow-x: auto; }
+.prose-fss pre code { border: 0; padding: 0; background: none; }
+.prose-fss blockquote { border-left: 3px solid var(--accent); padding-left: 1em; color: var(--muted); }
+.prose-fss table { width: 100%; border-collapse: collapse; font-size: 0.92em; }
+.prose-fss th, .prose-fss td { border: 1px solid var(--border); padding: 0.45em 0.7em; text-align: left; }
+.prose-fss th { background: var(--panel); }
+.prose-fss img { border-radius: 12px; border: 1px solid var(--border); max-height: 360px; }
+.prose-fss hr { border-color: var(--border); }

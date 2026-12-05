@@ -1,0 +1,61 @@
+{
+  "exported_at": "2026-12-05T15:06:37.831Z",
+  "guild": {
+    "id": "1445898862505230430",
+    "name": "VTX STORE • #500"
+  },
+  "missing_channels": [],
+  "channels": [
+    {
+      "channel": "manual-atk",
+      "channel_name": "・manual-atk",
+      "channel_id": "1469027254410412208",
+      "messages": 41,
+      "attachments": 73,
+      "downloaded": 1,
+      "skipped": 72,
+      "failed": 0,
+      "failures": []
+    },
+    {
+      "channel": "manual-cm",
+      "channel_name": "・manual-cm",
+      "channel_id": "1470157712300970067",
+      "messages": 4,
+      "attachments": 6,
+      "downloaded": 2,
+      "skipped": 4,
+      "failed": 0,
+      "failures": []
+    },
+    {
+      "channel": "manual-def",
+      "channel_name": "・manual-def",
+      "channel_id": "1469717590443167900",
+      "messages": 89,
+      "attachments": 4,
+      "downloaded": 0,
+      "skipped": 4,
+      "failed": 0,
+      "failures": []
+    },
+    {
+      "channel": "manual-gk",
+      "channel_name": "・manual-gk",
+      "channel_id": "1469717693581230174",
+      "messages": 12,
+      "attachments": 0,
+      "downloaded": 0,
+      "skipped": 0,
+      "failed": 0,
+      "failures": []
+    }
+  ],
+  "totals": {
+    "messages": 146,
+    "attachments": 83,
+    "downloaded": 3,
+    "skipped": 80,
+    "failed": 0
+  }
+}
